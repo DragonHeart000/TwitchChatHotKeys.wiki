@@ -1,3 +1,5 @@
 Welcome to the TwitchChatHotKeys wiki!
 
-//TODO ;)
+# Index
+
+* [Bind Variables](https://github.com/DragonHeart000/TwitchChatHotKeys/wiki/Bind-Variables)
